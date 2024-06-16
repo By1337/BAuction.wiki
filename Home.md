@@ -1,1 +1,1 @@
-Welcome to the BAuction wiki!
+Adding Custom Items to `/ah search` and Categories Using Executable Items as an Example [CLICK](https://github.com/By1337/BAuction/wiki/Custom-Items)
